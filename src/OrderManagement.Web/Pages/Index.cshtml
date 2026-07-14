@@ -1,0 +1,152 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+@section Style
+{
+    <link href="~/css/customer.css" rel="stylesheet" />
+
+}
+
+<section class="container py-4 py-md-5">
+    <div class="row container">
+        <div class="col-12 ">
+            <div class="card shadow-sm">
+
+                <div class="card-header">
+                    <h4>Orders</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-3">
+                            <label>Customer</label>
+                            <input id="customerName" class="form-control">
+                        </div>
+
+                        <div class="col-md-2">
+                            <label>Status</label>
+
+                            <select id="status" class="form-select">
+
+                                <option value="">All</option>
+                                <option value="0">Pending</option>
+                                <option value="1">Completed</option>
+                                <option value="2">Cancelled</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label>From</label>
+
+                            <input id="fromDate" type="date" class="form-control">
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <label>To</label>
+
+                            <input id="toDate" type="date" class="form-control">
+
+                        </div>
+
+                        <div class="col-md-1">
+
+                            <label>Min</label>
+
+                            <input id="minTotal" type="number" class="form-control">
+
+                        </div>
+
+                        <div class="col-md-1">
+
+                            <label>Max</label>
+
+                            <input id="maxTotal" type="number" class="form-control">
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <label>Keyword</label>
+
+                            <input id="keyword" class="form-control">
+
+                        </div>
+
+                        <div class="col-md-3 d-flex align-items-end">
+
+                            <button id="btnSearch" class="btn btn-primary">
+
+                                Search
+
+                            </button>
+
+                            <button id="btnReset" class="btn btn-secondary ms-2">
+
+                                Reset
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <table class="table table-hover">
+
+                        <thead>
+
+                            <tr>
+
+
+                                <th>Customer</th>
+
+                                <th>Date</th>
+
+                                <th>Total</th>
+
+                                <th>Status</th>
+
+                                <th>Discount</th>
+
+                                <th></th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="ordersBody">
+                        </tbody>
+
+                    </table>
+
+                    <nav>
+
+                        <ul id="pagination" class="pagination justify-content-end">
+                        </ul>
+
+                    </nav>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts
+{
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="~/js/order/orders.js"></script>
+
+
+}

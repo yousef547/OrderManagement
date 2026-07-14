@@ -1,0 +1,57 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+.page-shell {
+    min-height: 100vh;
+}
+
+.customer-card,
+.table-card {
+    border: 1px solid #d9e2ef;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.card-header h1 {
+    font-weight: 700;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control {
+    min-height: 42px;
+}
+
+.table-card {
+    overflow: hidden;
+}
+
+.index-column {
+    width: 72px;
+}
+
+.empty-state {
+    padding: 2rem 1rem;
+    color: #64748b;
+    font-weight: 600;
+    border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 575.98px) {
+    .card-header h1 {
+        font-size: 1.25rem;
+    }
+
+    .index-column {
+        width: 56px;
+    }
+}

@@ -1,0 +1,16 @@
+.min-item-name {
+    min-width: 220px;
+}
+
+.quantity-column {
+    min-width: 120px;
+}
+
+.price-column,
+.total-column {
+    min-width: 150px;
+}
+
+.action-column {
+    width: 72px;
+}
